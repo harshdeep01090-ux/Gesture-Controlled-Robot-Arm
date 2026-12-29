@@ -4,9 +4,9 @@ A robot arm in ROS 2 Jazzy, controlled with your hands in front of a webcam.
 
 Steer the arm by pinching and moving your hand, save two spots as A and B, work the gripper, or let the arm carry a block from A to B by itself. MoveIt 2 plans the motion, and the MuJoCo physics engine simulates the arm, the grip and the block.
 
-[![Watch the demo](media/cover.jpg)](media/demo.mp4)
+![Steering the arm by hand, then the automatic task](media/preview.webp)
 
-Click the picture to watch the demo (77 seconds).
+Steering, grabbing the block and the automatic task, at double speed. [Get the full video](media/demo.mp4?raw=true) (77 seconds, 9 MB).
 
 ## What you need
 
