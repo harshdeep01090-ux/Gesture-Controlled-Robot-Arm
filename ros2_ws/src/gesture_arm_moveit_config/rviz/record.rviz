@@ -1,0 +1,66 @@
+Panels: []
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 0.1
+      Plane Cell Count: 20
+      Color: 160; 160; 164
+      Alpha: 0.5
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Points A and B
+      Enabled: true
+      Topic:
+        Value: /arm/points
+        Depth: 1
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/Marker
+      Name: Block
+      Enabled: true
+      Topic:
+        Value: /block/marker
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+    - Class: rviz_default_plugins/RobotModel
+      Name: Robot
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Depth: 1
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: world
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Distance: 1.35
+      Focal Point:
+        X: 0.15
+        Y: 0
+        Z: 0.2
+      Pitch: 0.45
+      Yaw: 0.25
+      Target Frame: world
+Window Geometry:
+  Hide Left Dock: true
+  Hide Right Dock: true
+  X: 0
+  Y: 0
+  Width: 890
+  Height: 930

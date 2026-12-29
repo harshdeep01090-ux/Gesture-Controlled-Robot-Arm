@@ -1,0 +1,5 @@
+# Ubuntu needs LF line endings, Windows launchers need CRLF
+* text=auto eol=lf
+*.bat text eol=crlf
+*.mp4 binary
+*.jpg binary

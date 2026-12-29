@@ -1,0 +1,10 @@
+# Speeds (rad/s, m/s) match the URDF. Accelerations are estimates, as the URDF cannot hold them.
+joint_limits:
+  base_joint:        {has_velocity_limits: true, max_velocity: 2.0, has_acceleration_limits: true, max_acceleration: 4.0}
+  shoulder_joint:    {has_velocity_limits: true, max_velocity: 2.0, has_acceleration_limits: true, max_acceleration: 4.0}
+  elbow_joint:       {has_velocity_limits: true, max_velocity: 2.0, has_acceleration_limits: true, max_acceleration: 4.0}
+  wrist_roll_joint:  {has_velocity_limits: true, max_velocity: 3.0, has_acceleration_limits: true, max_acceleration: 6.0}
+  wrist_pitch_joint: {has_velocity_limits: true, max_velocity: 3.0, has_acceleration_limits: true, max_acceleration: 6.0}
+  hand_roll_joint:   {has_velocity_limits: true, max_velocity: 3.0, has_acceleration_limits: true, max_acceleration: 6.0}
+  left_finger_joint:  {has_velocity_limits: true, max_velocity: 0.1, has_acceleration_limits: true, max_acceleration: 0.5}
+  right_finger_joint: {has_velocity_limits: true, max_velocity: 0.1, has_acceleration_limits: true, max_acceleration: 0.5}

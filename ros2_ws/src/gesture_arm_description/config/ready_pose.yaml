@@ -1,0 +1,9 @@
+# Start pose: arm bent forward, gripper pointing straight down
+# (shoulder + elbow + wrist pitch = 180 degrees).
+/**:
+  ros__parameters:
+    zeros:
+      shoulder_joint: 0.4
+      elbow_joint: 1.2
+      wrist_pitch_joint: 1.5416
+      left_finger_joint: 0.02

@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded by finger_control/setup.ps1
+*.task
+
+# ROS 2 build output
+build/
+install/
+log/
+
+# Original recordings
+video/

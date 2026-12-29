@@ -1,0 +1,18 @@
+# Change these and restart. Metres and radians, measured from the middle of the arm's base:
+# x is forward, y is left, z is up. The gripper points straight down at A and B.
+/**:
+  ros__parameters:
+    point_a: [0.32, 0.20, 0.03]
+    point_b: [0.32, -0.20, 0.03]
+    # base, shoulder, elbow, wrist roll, wrist pitch, hand roll
+    home: [0.0, 0.4, 1.2, 0.0, 1.5416, 0.0]
+    finger_open: 0.04     # each finger, so the gap is twice this
+    finger_closed: 0.0
+    speed: 0.5            # part of the top speed, above 0 and up to 1
+    # Hand steering: lowest x, y, z and highest x, y, z of the tool point
+    steer_box: [0.15, -0.4, 0.02, 0.5, 0.4, 0.55]
+    steer_speed: 0.3         # m/s
+    steer_acceleration: 1.5  # m/s2
+    # The block starts on the floor at A
+    block_size: [0.04, 0.04, 0.06]   # the open gripper is 0.08 wide
+    block_mass: 0.1                  # kg

@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<robot name="gesture_arm">
+  <group name="arm">
+    <chain base_link="base_link" tip_link="tcp"/>
+  </group>
+  <group name="gripper">
+    <joint name="left_finger_joint"/>
+    <joint name="right_finger_joint"/>
+  </group>
+  <end_effector name="gripper" group="gripper" parent_link="tcp" parent_group="arm"/>
+
+  <group_state name="home" group="arm">
+    <joint name="base_joint" value="0"/>
+    <joint name="shoulder_joint" value="0.4"/>
+    <joint name="elbow_joint" value="1.2"/>
+    <joint name="wrist_roll_joint" value="0"/>
+    <joint name="wrist_pitch_joint" value="1.5416"/>
+    <joint name="hand_roll_joint" value="0"/>
+  </group_state>
+  <group_state name="open" group="gripper">
+    <joint name="left_finger_joint" value="0.04"/>
+  </group_state>
+  <group_state name="closed" group="gripper">
+    <joint name="left_finger_joint" value="0"/>
+  </group_state>
+
+  <!-- Neighbouring parts overlap at their shared joint, so they are not checked against each other -->
+  <disable_collisions link1="base_link" link2="shoulder_link" reason="Adjacent"/>
+  <disable_collisions link1="shoulder_link" link2="upper_arm_link" reason="Adjacent"/>
+  <disable_collisions link1="upper_arm_link" link2="forearm_link" reason="Adjacent"/>
+  <disable_collisions link1="forearm_link" link2="wrist_roll_link" reason="Adjacent"/>
+  <disable_collisions link1="wrist_roll_link" link2="wrist_pitch_link" reason="Adjacent"/>
+  <disable_collisions link1="wrist_pitch_link" link2="gripper_link" reason="Adjacent"/>
+  <disable_collisions link1="gripper_link" link2="left_finger_link" reason="Adjacent"/>
+  <disable_collisions link1="gripper_link" link2="right_finger_link" reason="Adjacent"/>
+  <disable_collisions link1="left_finger_link" link2="right_finger_link" reason="Touch when closed"/>
+</robot>
